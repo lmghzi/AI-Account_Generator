@@ -1,0 +1,5 @@
+{
+  "name": "AI Account Generator",
+  "description": "An application that uses AI to generate creative usernames and secure passwords based on user inputs like name and interests.",
+  "requestFramePermissions": []
+}
